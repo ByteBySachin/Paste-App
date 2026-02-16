@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 min-h-screen;
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .magic-gradient {
+    background: linear-gradient(135deg, #0A5F61 0%, #0C7779 100%);
+  }
+  
+  .magic-gradient-2 {
+    background: linear-gradient(135deg, #0C7779 0%, #14A0A2 100%);
+  }
+  
+  .magic-gradient-3 {
+    background: linear-gradient(135deg, #0A5F61 0%, #0C7779 100%);
+  }
+  
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(12, 119, 121, 0.4);
+  }
+  
+  .glow-effect-hover:hover {
+    box-shadow: 0 0 30px rgba(12, 119, 121, 0.6);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, #0C7779 0%, #14A0A2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+  }
+  
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+}
